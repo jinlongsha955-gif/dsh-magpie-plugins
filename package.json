@@ -1,0 +1,44 @@
+{
+  "name": "dsh-magpie-plugins",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Magpie 插件合集：Meta Muse (muse.ai) 提供方 —— 免订阅聊天/生图/生视频 + 设备命令工具调用 + 手机操控 + 服务器网关",
+  "type": "module",
+  "main": "./magpie-muse/index.mjs",
+  "exports": "./magpie-muse/index.mjs",
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "muse",
+    "meta",
+    "muse.ai",
+    "deepseek-harness",
+    "provider"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jinlongsha955-gif/dsh-magpie-plugins.git"
+  },
+  "homepage": "https://github.com/jinlongsha955-gif/dsh-magpie-plugins#readme",
+  "bugs": {
+    "url": "https://github.com/jinlongsha955-gif/dsh-magpie-plugins/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "magpie": {
+    "name": "Meta Muse",
+    "summary": {
+      "zh": "免订阅接入 Meta Muse：聊天、生图、生视频、多账号池，外加设备命令工具调用与手机操控",
+      "en": "Meta Muse without a subscription: chat, image, video, multi-account pool, plus device-command tool calling and phone control"
+    },
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiIGZpbGw9IiMwODY2ZmYiLz48cGF0aCBkPSJNNyAxNVY5bDUgNCA1LTR2NiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==",
+    "readme": "README.md"
+  },
+  "files": [
+    "magpie-muse/",
+    "README.md"
+  ],
+  "dependencies": {}
+}
