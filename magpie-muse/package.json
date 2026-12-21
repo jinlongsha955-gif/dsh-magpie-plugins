@@ -1,0 +1,27 @@
+{
+  "name": "magpie-muse",
+  "version": "0.1.0",
+  "description": "Meta Muse (muse.ai) provider for magpie — pure protocol (Noise XX over WebSocket), no browser. Multi-account, chat, image/video results, tool calling.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "muse",
+    "meta",
+    "muse.ai",
+    "deepseek-harness"
+  ],
+  "magpie": {
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiIGZpbGw9IiMwODY2ZmYiLz48cGF0aCBkPSJNNyAxNVY5bDUgNCA1LTR2NiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==",
+    "readme": "INSTALL.md"
+  },
+  "dependencies": {},
+  "files": [
+    "index.mjs",
+    "src/",
+    "INSTALL.md",
+    "package.json"
+  ]
+}

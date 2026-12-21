@@ -1,0 +1,25 @@
+{
+  "name": "local-file-card",
+  "version": "0.1.0",
+  "private": true,
+  "description": "把工作区里的文件以可点开的卡片形式显示在对话里",
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "文件卡片",
+      "en": "File card"
+    },
+    "icon": "document",
+    "contributes": {}
+  }
+}
